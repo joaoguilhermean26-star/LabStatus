@@ -1,0 +1,18 @@
+# Ambientes virtuais
+venv/
+.venv/
+
+# Bytecode e cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dados locais de teste (se existir pasta local)
+dados/
+*.log
+
+# Arquivos de ambiente e editores
+.env
+.vscode/
+.idea/
+.DS_Store
