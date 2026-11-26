@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Define a codificação utilizada pela página. -->
+    <meta charset="UTF-8">
+
+    <!-- Permite melhor adaptação a diferentes telas. -->
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <!-- Texto apresentado na aba do navegador. -->
+    <title>LabStatus</title>
+
+    <!-- Carrega nosso arquivo CSS. -->
+    <link rel="stylesheet"
+          href="{{ url_for('static',
+          filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- Conteúdo principal da aplicação. -->
+    <main class="container">
+
+        <h1>LabStatus</h1>
+
+        <p>
+            Painel didático de serviços do laboratório
+        </p>
+
+        <h2>Serviços</h2>
+
+        <ul>
+            <li>Servidor de Arquivos — ONLINE</li>
+            <li>Portal Acadêmico — ONLINE</li>
+            <li>Servidor de Impressão — MANUTENÇÃO</li>
+            <li>Servidor de Backup — ONLINE</li>
+        </ul>
+
+        <p>
+            <a href="/api/status">
+                Consultar API de status
+            </a>
+        </p>
+
+    </main>
+
+</body>
+</html>

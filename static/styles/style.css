@@ -1,0 +1,24 @@
+/* Define a aparência geral da página. */
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5f8;
+    margin: 0;
+    color: #1f2937;
+}
+
+/* Centraliza o conteúdo da aplicação. */
+.container {
+    max-width: 760px;
+    margin: 40px auto;
+    padding: 24px;
+}
+
+/* Aumenta o espaço entre os serviços. */
+li {
+    margin: 10px 0;
+}
+
+/* Destaca os links. */
+a {
+    font-weight: bold;
+}
